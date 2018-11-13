@@ -14,17 +14,15 @@
 
 	"phoneNumber": 999999999,
 
-	"isStudent": true,
+	"university": "User Univeristy or Study Center",
 
-	"studyCenter": "User Univeristy or Study Center",
+	"beginYear": 2018,
 
-	"yearBegin": 2018,
+	"endYear": 2018,
 
-	"yearEnd": 2018,
+	"title": "Most Recent Position",
 
-	"recentPosition": "Most Recent Position",
-
-	"recentCompany": "Most Recent Company",
+	"companyName": "Most Recent Company",
 
 	"photoUser": "User Photo", 
 
