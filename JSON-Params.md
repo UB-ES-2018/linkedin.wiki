@@ -24,6 +24,8 @@
 
 	"companyName": "Most Recent Company",
 
+        "beginYearCompany",
+
 	"photoUser": "User Photo", 
 
 	"postalCode": 00000
