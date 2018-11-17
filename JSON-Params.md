@@ -24,7 +24,7 @@
 
 	"companyName": "Most Recent Company",
 
-"beginYearCompany",
+        "beginYearCompany",
 
 	"photoUser": "User Photo", 
 
