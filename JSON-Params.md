@@ -1,8 +1,9 @@
 #Register
 
 ##Minimal Register Info
-
+~~~~
 {"firstName":"Lorem","secondName":"Ipsum","password":"123","email":"lorem@ipsum.com"}
+~~~~
 
 **Send to**: http://localhost:8080/users/register
 
