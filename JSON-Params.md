@@ -1,15 +1,15 @@
-#Register
+# Register
 
-##Minimal Register Info
+## Minimal Register Info
 ~~~~
 {"firstName":"Lorem","secondName":"Ipsum","password":"123","email":"lorem@ipsum.com"}
 ~~~~
 
 **Send to**: http://localhost:8080/users/register
 
-##Minimal Complementary Info
+## Minimal Complementary Info
 
-###Studies
+### Studies
 ~~~~
 {
 	"title":"Graduat",
@@ -21,7 +21,7 @@
 
 **Send to**: http://localhost:8080/users/addStudies
 
-###Job Experience
+### Job Experience
 ~~~~
 {
 	"title":"CEO",
@@ -32,7 +32,7 @@
 
 **Send to**: http://localhost:8080/users/addJobExperience
 
-###PostalCode + Country (Register 5)
+### PostalCode + Country (Register 5)
 
 ~~~~
 {
@@ -43,7 +43,7 @@
 
 **Send to**: http://localhost:8080/users/addPersonalInfo
 
-#Publication (Example)
+# Publication (Example)
  - MainText: Text of the publication
  - Comments: HashTable<Email, Comment(s)>
 ~~~~
@@ -56,7 +56,7 @@
 
 **Send to**: http://localhost:8080/users/addPublication
 
-##Example of an AppUser JSON
+## Example of an AppUser JSON
 ~~~~
 {
         "firstName": "a",
