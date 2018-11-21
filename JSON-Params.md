@@ -10,13 +10,14 @@
 ##Minimal Complementary Info
 
 ###Studies
-
+~~~~
 {
 	"title":"Graduat",
 	"university":"UAB",
 	"beginYear":"2010",
 	"endYear":"2018"
 }
+~~~~
 
 **Send to**: http://localhost:8080/users/addStudies
 
