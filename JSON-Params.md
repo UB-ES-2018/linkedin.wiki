@@ -22,38 +22,42 @@
 **Send to**: http://localhost:8080/users/addStudies
 
 ###Job Experience
-
+~~~~
 {
 	"title":"CEO",
 	"beginYear":"2010",
 	"company_Name":"Everis"
 }
+~~~~
 
 **Send to**: http://localhost:8080/users/addJobExperience
 
 ###PostalCode + Country (Register 5)
 
+~~~~
 {
 	"postalCode":"8080",
 	"country":"USA"
 }
+~~~~
 
 **Send to**: http://localhost:8080/users/addPersonalInfo
 
 #Publication (Example)
  - MainText: Text of the publication
  - Comments: HashTable<Email, Comment(s)>
-
+~~~~
 {
 	"mainText":"My first publi",
     "comments": {"email1":["Lorem","Ipsum"],"email2":["Est","Etc"]},
     "date": "2018-07-20" 
 }
+~~~~
 
 **Send to**: http://localhost:8080/users/addPublication
 
 ##Example of an AppUser JSON
-
+~~~~
 {
         "firstName": "a",
         "secondName": "k",
@@ -108,6 +112,7 @@
             }
         ]
     }
+~~~~
 
 
 
