@@ -114,5 +114,46 @@
     }
 ~~~~
 
+# Updates
+
+## Update User personal info
+ * For updating the _firstname_, _secondname_, _email_, _password_, _country_ and _postalCode_
+ * Just send the param to modify:
+
+~~~
+
+{
+	"firstname":"Lorem"
+}
+
+~~~
+
+ * Or simultaneous params:
+
+~~~
+
+{
+	"email":"Lorem@ipsum.com",
+	"postalCode":"8080"
+}
+
+~~~
+
+**Send to**: http://localhost:8080/users/updatePersonalInfo
+
+## Update Job Experience
+
+* Params that Linkedin allows to update: "company_Name" and "title"
+
+* For the moment a User can only have 1 Job experience. Linkedin just let the user change the name of the Company and your position, so just send this info to /addJobExperience and the method will replace the actual JobExperience to the new one. 
+
+## Update Studies
+
+* Params that Linkedin allows to update: "university" and "title"
+
+* Same: send info to /addStudies with the modified params. The method is implemented in a way that knows when it's an Update and when it's not.
+
+
+
 
 
