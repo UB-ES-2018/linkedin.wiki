@@ -1,3 +1,34 @@
+# Sprint 5
+
+# Add Friends
+
+ - It's a list. Send:
+
+~~~
+
+["joan.perez@gmail.com","marti.jimenez@outlook.com"]
+
+~~~
+
+ - It works if it's and update too!! Same format!
+
+**Send to**: http://localhost:8080/users/addFriends
+
+# Retrieve AppUser by Email
+
+ - It returns the AppUser JSON
+~~~
+
+["joan.perez@gmail.com""]
+
+~~~
+
+**Send to**: http://localhost:8080/users/getUserByMail
+
+
+
+# Sprint 1-2-3-4
+
 # Register
 
 ## Minimal Register Info
