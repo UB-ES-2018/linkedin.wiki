@@ -1,6 +1,6 @@
 # Sprint 5
 
-# Add Friends
+## Add Friends
 
  - It's a list. Send:
 
@@ -14,7 +14,7 @@
 
 **Send to**: http://localhost:8080/users/addFriends
 
-# Retrieve AppUser by Email
+## Retrieve AppUser by Email
 
  - It returns the AppUser JSON
 ~~~
