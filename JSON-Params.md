@@ -187,15 +187,40 @@
 
 ## Update Job Experience
 
-* Params that Linkedin allows to update: "company_Name" and "title"
+ - Send a Job Experience (modified) and the index of the Job Experience:
 
-* For the moment a User can only have 1 Job experience. Linkedin just let the user change the name of the Company and your position, so just send this info to /addJobExperience and the method will replace the actual JobExperience to the new one. 
+~~~~
+
+{
+	"index":0,
+	"title":"CEO",
+	"beginYear":"2010",
+	"company_Name":"Google"
+}
+
+~~~
+
+**Send to**: http://localhost:8080/users/updateJobExperience
 
 ## Update Studies
 
-* Params that Linkedin allows to update: "university" and "title"
+- Send a Study (modified) and his index:
 
-* Same: send info to /addStudies with the modified params. The method is implemented in a way that knows when it's an Update and when it's not.
+~~~~
+
+{
+	"index":1,
+    "title": "Enginieria Informatica",
+    "university": "UB",
+    "mark": 0,
+    "comment": null,
+    "beginYear": 2,
+    "endYear": 1
+}
+
+~~~
+
+**Send to**: http://localhost:8080/users/updateStudies
 
 
 
