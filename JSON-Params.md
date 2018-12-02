@@ -1,5 +1,18 @@
 # Sprint 5
 
+## Search engine
+
+ - Returns a SORTED list of AppUsers: the first user is the user with less levenshtein distance (the best match).
+ - Just send a String: the name + surname. Like:
+
+~~~
+
+"BlaiRas"
+
+~~~
+
+**Send to**: http://localhost:8080/users/search
+
 ## Add Friends
 
  - It's a list. Send:
