@@ -189,7 +189,7 @@
 
  - Send a Job Experience (modified) and the index of the Job Experience:
 
-~~~~
+~~~
 
 {
 	"index":0,
@@ -206,7 +206,7 @@
 
 - Send a Study (modified) and his index:
 
-~~~~
+~~~
 
 {
 	"index":1,
