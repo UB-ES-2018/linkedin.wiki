@@ -1,5 +1,11 @@
 # Sprint 5
 
+## Get sorted publications
+ - Returns List<Publications> sorted
+ - It's a get, just:
+
+**Send to**: http://localhost:8080/users/getSortedPubli
+
 ## Search engine
 
  - Returns a SORTED list of AppUsers: the first user is the user with less levenshtein distance (the best match).
