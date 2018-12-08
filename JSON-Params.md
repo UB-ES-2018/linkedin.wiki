@@ -1,5 +1,18 @@
 # Sprint 5
 
+## Update Comment(s) of a publication
+
+~~~
+
+{
+	"index":0,
+	"comment":"My first Comment",
+	"email":"lorem@ipsum.com"
+}
+
+**Send to**: http://localhost:8080/users/updateComments
+~~~
+
 ## Get sorted publications
  - Returns List<Publications> sorted
  - It's a get, just:
