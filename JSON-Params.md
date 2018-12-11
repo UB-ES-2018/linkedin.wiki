@@ -5,13 +5,14 @@
 ~~~
 
 {
-	"index":0,
-	"comment":"My first Comment",
-	"email":"lorem@ipsum.com"
+	"mainText":"My first Comment",
+	"date":"2018-07-20"
+"user":${appUser}
 }
 
-**Send to**: http://localhost:8080/users/updateComments
 ~~~
+
+**Send to**: http://localhost:8080/users/addComment{id} (where "id" is the "id" of the Publication
 
 ## Get sorted publications
  - Returns List<Publications> sorted
@@ -21,13 +22,10 @@
 
 ## Search engine
 
- - Returns a SORTED list of AppUsers: the first user is the user with less levenshtein distance (the best match).
- - Just send a String: the name + surname. Like:
-
+ - Uses Levenshtein distance to find the best match
+ - Every user has their last search stored (as a List<AppUser> where the first one is the user with LESS dist.) after a POST from front like this:
 ~~~
-
-"BlaiRas"
-
+{"search":"BlaiRas"}
 ~~~
 
 **Send to**: http://localhost:8080/users/search
@@ -38,13 +36,14 @@
 
 ~~~
 
-["joan.perez@gmail.com","marti.jimenez@outlook.com"]
+{"list":["joan.perez@gmail.com","marti.jimenez@outlook.com"]}
 
 ~~~
 
- - It works if it's and update too!! Same format!
+ - It works if it's and update too or if it's just one email.
+ - We check if the email is already stored or if the email is the email of the user itself.
 
-**Send to**: http://localhost:8080/users/addFriends
+**Send to**: http://localhost:8080/users/addFriends (It's also stored in appUser)
 
 ## Retrieve AppUser by Email
 
@@ -56,8 +55,6 @@
 ~~~
 
 **Send to**: http://localhost:8080/users/getUserByMail
-
-
 
 # Sprint 1-2-3-4
 
